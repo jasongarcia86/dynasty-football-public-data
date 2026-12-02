@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:24:25.728Z",
+  "generated_at": "2026-12-02T12:50:55.113Z",
   "team_name": "Emeka Boomshakalaka",
   "current_roster": {
     "QB": [
@@ -120,9 +120,9 @@
       "pos": "WR",
       "age": 25,
       "team": "MIA",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "score": 75,
-      "reason": "age 25 · out (Out) · tagged surplus"
+      "reason": "age 25 · out (IR) · tagged surplus"
     },
     {
       "name": "Rashod Bateman",
