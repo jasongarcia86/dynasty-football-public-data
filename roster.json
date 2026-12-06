@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:50:55.113Z",
+  "generated_at": "2026-12-06T22:11:30.148Z",
   "team_name": "Emeka Boomshakalaka",
   "current_roster": {
     "QB": [
@@ -116,6 +116,15 @@
       "reason": "age 27 · out (IR) · tagged surplus"
     },
     {
+      "name": "Xavier Legette",
+      "pos": "WR",
+      "age": 25,
+      "team": "CAR",
+      "injury_status": "IR",
+      "score": 75,
+      "reason": "age 25 · out (IR) · tagged surplus"
+    },
+    {
       "name": "Malik Washington",
       "pos": "WR",
       "age": 25,
@@ -168,15 +177,6 @@
       "injury_status": null,
       "score": 26,
       "reason": "age 26 · tagged surplus"
-    },
-    {
-      "name": "Xavier Legette",
-      "pos": "WR",
-      "age": 25,
-      "team": "CAR",
-      "injury_status": null,
-      "score": 25,
-      "reason": "age 25 · tagged surplus"
     },
     {
       "name": "Anthony Richardson",
