@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:43:02.806Z",
+  "generated_at": "2026-12-09T01:09:06.679Z",
   "team_name": "Emeka Boomshakalaka",
   "current_roster": {
     "QB": [
@@ -143,6 +143,15 @@
       "reason": "age 27 · Q · tagged surplus"
     },
     {
+      "name": "Javonte Williams",
+      "pos": "RB",
+      "age": 26,
+      "team": "DAL",
+      "injury_status": "Questionable",
+      "score": 36,
+      "reason": "age 26 · Q · tagged surplus"
+    },
+    {
       "name": "Tua Tagovailoa",
       "pos": "QB",
       "age": 28,
@@ -168,15 +177,6 @@
       "injury_status": null,
       "score": 27,
       "reason": "age 27 · tagged surplus"
-    },
-    {
-      "name": "Javonte Williams",
-      "pos": "RB",
-      "age": 26,
-      "team": "DAL",
-      "injury_status": null,
-      "score": 26,
-      "reason": "age 26 · tagged surplus"
     },
     {
       "name": "Anthony Richardson",
