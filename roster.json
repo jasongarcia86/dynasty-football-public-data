@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:16:23.494Z",
+  "generated_at": "2026-12-20T18:58:46.395Z",
   "team_name": "Emeka Boomshakalaka",
   "current_roster": {
     "QB": [
@@ -107,24 +107,6 @@
   },
   "cut_candidates": [
     {
-      "name": "Malik Willis",
-      "pos": "QB",
-      "age": 27,
-      "team": "MIA",
-      "injury_status": "IR",
-      "score": 77,
-      "reason": "age 27 · out (IR) · tagged surplus"
-    },
-    {
-      "name": "Rashod Bateman",
-      "pos": "WR",
-      "age": 27,
-      "team": "BAL",
-      "injury_status": "Out",
-      "score": 77,
-      "reason": "age 27 · out (Out) · tagged surplus"
-    },
-    {
       "name": "Xavier Legette",
       "pos": "WR",
       "age": 25,
@@ -141,15 +123,6 @@
       "injury_status": "IR",
       "score": 75,
       "reason": "age 25 · out (IR) · tagged surplus"
-    },
-    {
-      "name": "Javonte Williams",
-      "pos": "RB",
-      "age": 26,
-      "team": "DAL",
-      "injury_status": "Questionable",
-      "score": 36,
-      "reason": "age 26 · Q · tagged surplus"
     },
     {
       "name": "Tua Tagovailoa",
@@ -170,6 +143,15 @@
       "reason": "age 28 · tagged surplus"
     },
     {
+      "name": "Malik Willis",
+      "pos": "QB",
+      "age": 27,
+      "team": "MIA",
+      "injury_status": null,
+      "score": 27,
+      "reason": "age 27 · tagged surplus"
+    },
+    {
       "name": "Rachaad White",
       "pos": "RB",
       "age": 27,
@@ -177,6 +159,24 @@
       "injury_status": null,
       "score": 27,
       "reason": "age 27 · tagged surplus"
+    },
+    {
+      "name": "Rashod Bateman",
+      "pos": "WR",
+      "age": 27,
+      "team": "BAL",
+      "injury_status": null,
+      "score": 27,
+      "reason": "age 27 · tagged surplus"
+    },
+    {
+      "name": "Javonte Williams",
+      "pos": "RB",
+      "age": 26,
+      "team": "DAL",
+      "injury_status": null,
+      "score": 26,
+      "reason": "age 26 · tagged surplus"
     },
     {
       "name": "Anthony Richardson",
