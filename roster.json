@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:40:26.944Z",
+  "generated_at": "2026-12-27T19:20:13.494Z",
   "team_name": "Emeka Boomshakalaka",
   "current_roster": {
     "QB": [
@@ -125,6 +125,15 @@
       "reason": "age 25 · out (IR) · tagged surplus"
     },
     {
+      "name": "Anthony Richardson",
+      "pos": "QB",
+      "age": 24,
+      "team": "IND",
+      "injury_status": "Questionable",
+      "score": 34,
+      "reason": "age 24 · Q · tagged surplus"
+    },
+    {
       "name": "Tua Tagovailoa",
       "pos": "QB",
       "age": 28,
@@ -177,15 +186,6 @@
       "injury_status": null,
       "score": 26,
       "reason": "age 26 · tagged surplus"
-    },
-    {
-      "name": "Anthony Richardson",
-      "pos": "QB",
-      "age": 24,
-      "team": "IND",
-      "injury_status": null,
-      "score": 24,
-      "reason": "age 24 · tagged surplus"
     },
     {
       "name": "Riley Leonard",
