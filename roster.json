@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:20:13.494Z",
+  "generated_at": "2026-12-28T23:07:40.878Z",
   "team_name": "Emeka Boomshakalaka",
   "current_roster": {
     "QB": [
@@ -107,6 +107,15 @@
   },
   "cut_candidates": [
     {
+      "name": "Malik Willis",
+      "pos": "QB",
+      "age": 27,
+      "team": "MIA",
+      "injury_status": "Out",
+      "score": 77,
+      "reason": "age 27 · out (Out) · tagged surplus"
+    },
+    {
       "name": "Xavier Legette",
       "pos": "WR",
       "age": 25,
@@ -150,15 +159,6 @@
       "injury_status": null,
       "score": 28,
       "reason": "age 28 · tagged surplus"
-    },
-    {
-      "name": "Malik Willis",
-      "pos": "QB",
-      "age": 27,
-      "team": "MIA",
-      "injury_status": null,
-      "score": 27,
-      "reason": "age 27 · tagged surplus"
     },
     {
       "name": "Rachaad White",
